@@ -5,7 +5,7 @@ This repository contains three BPMN 2.0 process models built in Camunda Modeler,
 ## Repository structure
 
 ```
-bpmn-assignment/
+WorkflowAutomation-bpmn-process-assignment/
 ├── README.md
 ├── diagrams/
 │   ├── employee-leave-approval.bpmn
@@ -81,15 +81,4 @@ bpmn-assignment/
 **Diagram:**
 ![IT Service Request Process](images/it-service-request.png)
 
-## How to view or edit the diagrams
 
-1. Install [Camunda Modeler](https://camunda.com/download/modeler/)
-2. Open any `.bpmn` file from the `diagrams/` folder
-3. Diagrams can be edited directly on the canvas or exported via **File → Export as → PNG/SVG**
-
-## Verification checklist
-
-- [x] Every gateway has at least two labeled outgoing sequence flows (labels on the arrows, not separate task boxes)
-- [x] Every path in each diagram terminates at an End Event
-- [x] Diagrams open without errors in Camunda Modeler
-- [ ] Diagram images in `images/` match the current `.bpmn` files
